@@ -1,0 +1,17 @@
+This project includes libraries directly from the DFRobot github
+site as git 'submodules'.
+
+These libraries have their own license, which completly superceeds the license for this project
+
+I thank DFRobot for the opertunity to use these libraries.
+
+These libraries Specifically:
+   * The DFRobot_MatrixLidar library
+      downloaded from "git@github.com:DFRobot/DFRobot_MatrixLidar.git"
+      		 and stored in "lib/DFRobot_MatrixLidar"
+	
+   * The DFRobot_GDL library
+      downloaded from "git@github.com:DFRobot/DFRobot_GDL.git"
+      		 and stored in "lib/DFRobot_GDL"
+     	 
+
