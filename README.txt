@@ -23,7 +23,7 @@ LIBRARIES:
 	  url = https://github.com/DFRobot/DFRobot_GDL.git
 
 The following will clone the repository AND retrieve the submodules:
-    git clone --submodules --recurse-submodules <repository-url>    
+    git clone --recursive <repository-url>    
 = = = = = = = = = = = = = = =
 Pin Wiring:
 	Library: DFRobot GDL.
