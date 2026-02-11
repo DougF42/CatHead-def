@@ -1,0 +1,6 @@
+[submodule "lib/DFRobot_MatrixLidar"]
+	path = lib/DFRobot_MatrixLidar
+	url = git@github.com:DFRobot/DFRobot_MatrixLidar.git
+[submodule "lib/DFRobot_GDL"]
+	path = lib/DFRobot_GDL
+	url = git@github.com:DFRobot/DFRobot_GDL.git
