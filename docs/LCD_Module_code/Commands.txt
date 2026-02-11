@@ -1,0 +1,25 @@
+Commands for the Eyes (Suggested)
+
+Colors: 
+BLACK,"BLACK",  "blue", "NavyBlue", "SkyBlue",  "cyanBlue", "darkGeen","OliveGreen"
+"Teal", "DeepRed", "purple", , 
+"DarkGray", "green", "red", "magenta", "yellow",
+"Orange",  "Pink", "lightWhite", "white"
+
+(1) CONFIGURATION (default colors shown)
+
+ - Eyelid color <brown>
+ - Iris Color   <white>
+ - Eyeball Color <blue>
+ - ?Eyeball size  <percent>
+
+(2) GENERAL ACTIONS
+ - EDIR | <dir_leftEye>| <dir_rightEye>      - Move eyes to left or right. 0 =center -100=left, +100=right
+ - Wink  <time-to-blink> | <leftPcnt>|<rightPcnt> - drop the eyelid and retract to current value. 1010=closed.
+ - Open | [left] | [ right]                  - how 'open' are the eyes. 0 is closed, 100 is full open
+
+(2) MOOD (tilt the eyebrows a little)
+ - mood [normal, Sweet, mad] [percentage]
+        Mad - Darken colors, eyebrow center dropped
+        sweet - lighten colors, eyebrow center raised
+

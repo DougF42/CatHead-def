@@ -1,0 +1,10 @@
+
+This directory contains two submodules (libraries) that are downloaded
+from Github (they are 'not' available thru platformio libvrary manager).
+
+These are known to git as submodules. If you cloned the library without the
+'--recurse-submodules' flag, the following command will populate this directory:
+  cd <project-directory>
+  git submodule update --init --recursive
+  
+.

@@ -1,0 +1,15 @@
+#
+# test seq 1
+# Eyes (both) alternate red->green oposite each other,
+# Pace: Each change at 2 second intervals
+#
+1000|00|IRIS|red
+2000|01|IRIS|green
+2000|00|IRIS|green
+2000|01|IRIS|red
+
+2000|01|IRIS|green
+2000|00|IRIS|red
+2000|01|IRIS|red
+2000|00|IRIS|green
+
